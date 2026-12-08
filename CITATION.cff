@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Gebruik je deze data? Vermeld dan de bron."
+title: "Terugleververgoeding en stekkerbatterij-opbrengst per energieleverancier (NL + BE)"
+authors:
+  - name: "Stekkergids"
+    website: "https://stekkergids.nl/"
+date-released: 2026-12-04
+license: CC-BY-4.0
+url: "https://stekkergids.nl/stekkerbatterij/per-energieleverancier/"
+repository-code: "https://github.com/stekkergids/terugleververgoeding-data"
+keywords: [stekkerbatterij, thuisbatterij, terugleververgoeding, salderen, injectievergoeding, energieleverancier, open data]

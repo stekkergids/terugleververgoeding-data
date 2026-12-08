@@ -1,0 +1,26 @@
+{
+  "titel": "Gemiddelde injectievergoeding Vlaanderen, heel 2025",
+  "bron": "Vlaamse Nutsregulator, Prijzenrapport RAPP-2026-07, p. 61-62 en 68",
+  "toepassing": "https://stekkergids.be/stekkerbatterij/injectievergoeding/",
+  "licentie_bewerking": "CC BY 4.0 (Stekkergids); brondata: Vlaamse Nutsregulator",
+  "rijen": [
+    {
+      "contracttype": "gemiddeld",
+      "injectievergoeding_ct_per_kwh": 3.16
+    },
+    {
+      "contracttype": "vast",
+      "injectievergoeding_ct_per_kwh": 2.4,
+      "benadering": true
+    },
+    {
+      "contracttype": "variabel",
+      "injectievergoeding_ct_per_kwh": 3.24,
+      "benadering": true
+    },
+    {
+      "contracttype": "dynamisch",
+      "injectievergoeding_ct_per_kwh": 1.92
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "titel": "Netto terugleververgoeding 2027 en opbrengst stekkerbatterij per energieleverancier (Nederland)",
+  "stand": "2026-12-04",
+  "bron": "https://stekkergids.nl/stekkerbatterij/per-energieleverancier/",
+  "licentie": "CC BY 4.0, naamsvermelding: Stekkergids (stekkergids.nl)",
+  "aannames": {
+    "zonnepanelen": 10,
+    "stroomafname_kwh_per_jaar": 2300,
+    "stroomprijs_eur_per_kwh": 0.29,
+    "saldering": "gestopt per 1-1-2027",
+    "netto_terugleververgoeding": "terugleververgoeding minus eventuele terugleverkosten, ct per kWh, inclusief btw, vast contract"
+  },
+  "rijen": [
+    {
+      "leverancier": "Eneco",
+      "netto_terugleververgoeding_2027_ct_per_kwh": 4.34,
+      "marstek_venus_e_3_0_besparing_eur_per_jaar": 244,
+      "marstek_venus_e_3_0_terugverdientijd_jaar": 4.8,
+      "zendure_solarflow_2400_ac_plus_besparing_eur_per_jaar": 131,
+      "zendure_solarflow_2400_ac_plus_terugverdientijd_jaar": 7.1
+    },
+    {
+      "leverancier": "Vattenfall",
+      "netto_terugleververgoeding_2027_ct_per_kwh": 3.99,
+      "marstek_venus_e_3_0_besparing_eur_per_jaar": 248,
+      "marstek_venus_e_3_0_terugverdientijd_jaar": 4.7,
+      "zendure_solarflow_2400_ac_plus_besparing_eur_per_jaar": 133,
+      "zendure_solarflow_2400_ac_plus_terugverdientijd_jaar": 6.9
+    },
+    {
+      "leverancier": "Energiek",
+      "netto_terugleververgoeding_2027_ct_per_kwh": 3.95,
+      "marstek_venus_e_3_0_besparing_eur_per_jaar": 249,
+      "marstek_venus_e_3_0_terugverdientijd_jaar": 4.7,
+      "zendure_solarflow_2400_ac_plus_besparing_eur_per_jaar": 134,
+      "zendure_solarflow_2400_ac_plus_terugverdientijd_jaar": 6.9
+    },
+    {
+      "leverancier": "Oxxio",
+      "netto_terugleververgoeding_2027_ct_per_kwh": 3.81,
+      "marstek_venus_e_3_0_besparing_eur_per_jaar": 251,
+      "marstek_venus_e_3_0_terugverdientijd_jaar": 4.6,
+      "zendure_solarflow_2400_ac_plus_besparing_eur_per_jaar": 135,
+      "zendure_solarflow_2400_ac_plus_terugverdientijd_jaar": 6.9
+    },
+    {
+      "leverancier": "Essent",
+      "netto_terugleververgoeding_2027_ct_per_kwh": 3.78,
+      "marstek_venus_e_3_0_besparing_eur_per_jaar": 251,
+      "marstek_venus_e_3_0_terugverdientijd_jaar": 4.6,
+      "zendure_solarflow_2400_ac_plus_besparing_eur_per_jaar": 135,
+      "zendure_solarflow_2400_ac_plus_terugverdientijd_jaar": 6.9
+    },
+    {
+      "leverancier": "Budget Thuis",
+      "netto_terugleververgoeding_2027_ct_per_kwh": 2.5,
+      "marstek_venus_e_3_0_besparing_eur_per_jaar": 267,
+      "marstek_venus_e_3_0_terugverdientijd_jaar": 4.3,
+      "zendure_solarflow_2400_ac_plus_besparing_eur_per_jaar": 144,
+      "zendure_solarflow_2400_ac_plus_terugverdientijd_jaar": 6.4
+    },
+    {
+      "leverancier": "DELTA Energie",
+      "netto_terugleververgoeding_2027_ct_per_kwh": 2,
+      "marstek_venus_e_3_0_besparing_eur_per_jaar": 274,
+      "marstek_venus_e_3_0_terugverdientijd_jaar": 4.2,
+      "zendure_solarflow_2400_ac_plus_besparing_eur_per_jaar": 147,
+      "zendure_solarflow_2400_ac_plus_terugverdientijd_jaar": 6.2
+    },
+    {
+      "leverancier": "Energiedirect",
+      "netto_terugleververgoeding_2027_ct_per_kwh": 1,
+      "marstek_venus_e_3_0_besparing_eur_per_jaar": 287,
+      "marstek_venus_e_3_0_terugverdientijd_jaar": 4,
+      "zendure_solarflow_2400_ac_plus_besparing_eur_per_jaar": 154,
+      "zendure_solarflow_2400_ac_plus_terugverdientijd_jaar": 5.9
+    },
+    {
+      "leverancier": "Coolblue Energie",
+      "netto_terugleververgoeding_2027_ct_per_kwh": 0.5,
+      "marstek_venus_e_3_0_besparing_eur_per_jaar": 293,
+      "marstek_venus_e_3_0_terugverdientijd_jaar": 3.9,
+      "zendure_solarflow_2400_ac_plus_besparing_eur_per_jaar": 158,
+      "zendure_solarflow_2400_ac_plus_terugverdientijd_jaar": 5.8
+    },
+    {
+      "leverancier": "Pure Energie",
+      "netto_terugleververgoeding_2027_ct_per_kwh": 0.25,
+      "marstek_venus_e_3_0_besparing_eur_per_jaar": 297,
+      "marstek_venus_e_3_0_terugverdientijd_jaar": 3.9,
+      "zendure_solarflow_2400_ac_plus_besparing_eur_per_jaar": 160,
+      "zendure_solarflow_2400_ac_plus_terugverdientijd_jaar": 5.7
+    },
+    {
+      "leverancier": "Vandebron",
+      "netto_terugleververgoeding_2027_ct_per_kwh": 0.25,
+      "marstek_venus_e_3_0_besparing_eur_per_jaar": 297,
+      "marstek_venus_e_3_0_terugverdientijd_jaar": 3.9,
+      "zendure_solarflow_2400_ac_plus_besparing_eur_per_jaar": 160,
+      "zendure_solarflow_2400_ac_plus_terugverdientijd_jaar": 5.7
+    },
+    {
+      "leverancier": "Zonopnaam",
+      "netto_terugleververgoeding_2027_ct_per_kwh": 0.25,
+      "marstek_venus_e_3_0_besparing_eur_per_jaar": 297,
+      "marstek_venus_e_3_0_terugverdientijd_jaar": 3.9,
+      "zendure_solarflow_2400_ac_plus_besparing_eur_per_jaar": 160,
+      "zendure_solarflow_2400_ac_plus_terugverdientijd_jaar": 5.7
+    }
+  ]
+}
