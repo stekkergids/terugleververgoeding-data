@@ -2,7 +2,7 @@
 
 Open dataset van [Stekkergids](https://stekkergids.nl/): wat je in 2027 netto krijgt voor teruggeleverde stroom bij elke grote Nederlandse energieleverancier, en wat een stekkerbatterij daardoor per jaar oplevert. Plus de gemiddelde Vlaamse injectievergoeding over 2025.
 
-**Stand:** 4 december 2026 (NL) · heel 2025 (BE)
+**Stand:** 11 december 2026 (NL) · heel 2025 (BE)
 **Licentie:** [CC BY 4.0](LICENSE). Vrij te gebruiken, ook commercieel, met naamsvermelding: *Bron: Stekkergids (stekkergids.nl)*, met link.
 
 ## Waarom deze data
