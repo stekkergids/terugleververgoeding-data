@@ -1,6 +1,6 @@
 {
   "titel": "Netto terugleververgoeding 2027 en opbrengst stekkerbatterij per energieleverancier (Nederland)",
-  "stand": "2026-12-04",
+  "stand": "2026-12-11",
   "bron": "https://stekkergids.nl/stekkerbatterij/per-energieleverancier/",
   "licentie": "CC BY 4.0, naamsvermelding: Stekkergids (stekkergids.nl)",
   "aannames": {
@@ -21,8 +21,8 @@
     },
     {
       "leverancier": "Vattenfall",
-      "netto_terugleververgoeding_2027_ct_per_kwh": 3.99,
-      "marstek_venus_e_3_0_besparing_eur_per_jaar": 248,
+      "netto_terugleververgoeding_2027_ct_per_kwh": 4.06,
+      "marstek_venus_e_3_0_besparing_eur_per_jaar": 247,
       "marstek_venus_e_3_0_terugverdientijd_jaar": 4.7,
       "zendure_solarflow_2400_ac_plus_besparing_eur_per_jaar": 133,
       "zendure_solarflow_2400_ac_plus_terugverdientijd_jaar": 6.9
